@@ -1,0 +1,6 @@
+function addToCart(Piezoelectric tiles, 5500000) {
+  let cart = JSON.parse(localStorage.getItem("cart")) || [];
+  cart.push({ Piezoelectric tiles, 5500000 });
+  localStorage.setItem("cart", JSON.stringify(cart));
+  alert("Đã thêm vào giỏ hàng!");
+}
